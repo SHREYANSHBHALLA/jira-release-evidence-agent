@@ -1,0 +1,35 @@
+
+# Secrets and environment
+.env
+.env.*
+!.env.example
+env.txt
+
+# Virtual environment
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# IDE files
+.vscode/
+.idea/
+
+# Temporary and debugging artifacts
+assessment_progress.json
+req01_investigation.json
+targeted_review_results.json
+check_schema.py
+inspect_dataset.py
+inspect_requirements.py
+agent.py
+evidence_schema.json
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
